@@ -1,0 +1,10 @@
+# Config Data
+TICKER = 'BBCA.JK'
+PERIOD = '7Y'
+
+# Config LSTM
+TIME_STEP = 30
+TRAIN_TEST_SPLIT = 0.8
+
+EPOCHS = 100
+BATCH_SIZE = 64
